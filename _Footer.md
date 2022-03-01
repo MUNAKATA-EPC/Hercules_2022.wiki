@@ -1,0 +1,8 @@
+## ハードウェア関連
+### 3Dデータ
+* Ver.2019 : [Hercules 2019](https://a360.co/3twECFB)
+* Ver.2021 : [Hercules 2021](https://a360.co/2Py155Z)
+## ソフトウェア関連
+
+
+## 大会情報
