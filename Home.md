@@ -7,7 +7,7 @@
 * Teensyの書き込みにはTeensyduinoを使用します。公式HPからダウンロードしてください
 * Arduinoの互換ボードを使用する際はCH340用のドライバが必要です。
 ### システム図
-
+![](https://pbs.twimg.com/media/FHg4WlHacAAV1qh?format=png&name=small)
 ## 大会情報
 ### 2022九州ブロック大会
 * 試合動画([GooglePhoto](https://photos.app.goo.gl/LG8dm94gbuP9G3MH7))
